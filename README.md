@@ -1,14 +1,17 @@
 <div align="center">
 
-# Cosyne
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://dogmatiq.io/res/img/dynamic/repo/cosyne/banner/dark.svg">
+  <img alt="Dogmatiq cosyne" src="https://dogmatiq.io/res/img/dynamic/repo/cosyne/banner/light.svg" height="44">
+</picture>
 
 Cosyne provides [context](https://pkg.go.dev/context/?tab=doc)-aware
 synchronization primitives for Go.
 
-[![Documentation](https://img.shields.io/badge/go.dev-documentation-007d9c?&style=for-the-badge)](https://pkg.go.dev/github.com/dogmatiq/cosyne)
-[![Latest Version](https://img.shields.io/github/tag/dogmatiq/cosyne.svg?&style=for-the-badge&label=semver)](https://github.com/dogmatiq/cosyne/releases)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/dogmatiq/cosyne/ci.yml?style=for-the-badge&branch=main)](https://github.com/dogmatiq/cosyne/actions/workflows/ci.yml)
-[![Code Coverage](https://img.shields.io/codecov/c/github/dogmatiq/cosyne/main.svg?style=for-the-badge)](https://codecov.io/github/dogmatiq/cosyne)
+[![API reference](https://dogmatiq.io/res/img/dynamic/repo/cosyne/badge/docs.svg)](https://pkg.go.dev/github.com/dogmatiq/cosyne)
+[![Latest version](https://dogmatiq.io/res/img/dynamic/repo/cosyne/badge/semver.svg)](https://github.com/dogmatiq/cosyne/releases)
+[![Build status](https://dogmatiq.io/res/img/dynamic/repo/cosyne/badge/build.svg)](https://github.com/dogmatiq/cosyne/actions/workflows/ci.yml)
+[![Code coverage](https://dogmatiq.io/res/img/dynamic/repo/cosyne/badge/coverage.svg)](https://codecov.io/github/dogmatiq/cosyne)
 
 </div>
 
